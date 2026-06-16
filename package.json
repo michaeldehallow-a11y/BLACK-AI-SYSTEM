@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-ai-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Business AI Chatbot for 𖤐𓂀𝕭LACKTEMPES𝕿𓂀𖤐",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "ai",
+    "chatbot",
+    "meta",
+    "openai"
+  ],
+  "author": "𖤐𓂀𝕭LACKTEMPES𝕿𓂀𖤐",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.18.0",
+    "body-parser": "^2.3.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.42.0"
+  }
+}

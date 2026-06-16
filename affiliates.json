@@ -1,0 +1,26 @@
+[
+    {
+        "keywords": ["gaming", "pc", "laptop", "setup"],
+        "product": "Pro Gaming Headset",
+        "link": "https://amzn.to/example-gaming-headset",
+        "description": "High-quality audio for immersive gaming."
+    },
+    {
+        "keywords": ["football", "soccer", "boots", "jersey"],
+        "product": "Elite Football Boots",
+        "link": "https://example.com/football-boots",
+        "description": "Top-tier performance on the pitch."
+    },
+    {
+        "keywords": ["ai", "chatbot", "automation"],
+        "product": "AI Masterclass Course",
+        "link": "https://example.com/ai-course",
+        "description": "Learn to build advanced AI agents."
+    },
+    {
+        "keywords": ["art", "design", "character", "drawing"],
+        "product": "Digital Art Tablet",
+        "link": "https://example.com/art-tablet",
+        "description": "The best tool for digital character design."
+    }
+]
